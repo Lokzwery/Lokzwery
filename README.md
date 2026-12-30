@@ -53,14 +53,14 @@ a.a.a.a.a.a.
 ### :zap: Actividad reciente
 
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [daangn/seed-design](https://github.com/daangn/seed-design)<br>
-2. ⭐ Starred [kufu/smarthr-ui](https://github.com/kufu/smarthr-ui)<br>
-3. ⭐ Starred [ubie-oss/terraform-provider-lightdash](https://github.com/ubie-oss/terraform-provider-lightdash)<br>
-4. ⭐ Starred [pinterest/gestalt](https://github.com/pinterest/gestalt)<br>
-5. ⭐ Starred [carbon-design-system/carbon](https://github.com/carbon-design-system/carbon)<br>
+1. ⭐ Starred [mhammond/pywin32](https://github.com/mhammond/pywin32)<br>
+2. ⭐ Starred [daangn/seed-design](https://github.com/daangn/seed-design)<br>
+3. ⭐ Starred [kufu/smarthr-ui](https://github.com/kufu/smarthr-ui)<br>
+4. ⭐ Starred [ubie-oss/terraform-provider-lightdash](https://github.com/ubie-oss/terraform-provider-lightdash)<br>
+5. ⭐ Starred [pinterest/gestalt](https://github.com/pinterest/gestalt)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 29th, 2026, 7:46:39 PM
+Last Updated: Wednesday, December 30th, 2026, 5:44:23 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 Contact
